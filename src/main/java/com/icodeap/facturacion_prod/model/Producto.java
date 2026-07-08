@@ -11,8 +11,9 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "productos")
-@Getter
 @Setter
+@Getter
+
 public class Producto {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
